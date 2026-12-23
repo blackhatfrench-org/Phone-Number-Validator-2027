@@ -1,6 +1,10 @@
 # PHONE NUMBER VALIDATOR
 ### Advanced International Number Verification, Bulk Data Processing & CSV Intelligence
 
+Cannal : https://t.me/blackhatfrenchOfficiel
+
+Web site : [blackhatfrench.org](https://blackhatfrench.org/)
+
 ## Overview
 
 **Phone Number Validator** is a comprehensive data-validation utility engineered to streamline the inspection, classification and standardisation of telephone numbers across large datasets. Its automated validation engine enables users to process thousands of entries within a single operation, identifying malformed records, detecting inconsistencies and distinguishing correctly structured numbers from invalid or incomplete entries.
